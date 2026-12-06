@@ -1,0 +1,11 @@
+stock = ["rice", "sugar", "flour"]
+rates = (180, 160, 120)
+stock.append("oil")
+rates += (550,)
+print(stock, rates, len(stock) == len(rates))
+rate_list = list(rates)
+rate_list.sort()
+print(rate_list[-1], rate_list[0])
+sorted_stock = stock.copy()
+sorted_stock.sort()
+print(sorted_stock, stock)
